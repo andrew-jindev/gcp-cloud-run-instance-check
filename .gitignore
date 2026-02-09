@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+
+# GCP Result Files
+check_result_*.json
+target.json
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,16 @@
+[
+  {
+    "projectId": "your-project-id",
+    "region": "asia-northeast1",
+    "cloudRuns": [
+      {
+        "name": "service-name-1",
+        "expectedMinInstances": 1
+      },
+      {
+        "name": "service-name-2",
+        "expectedMinInstances": 1
+      }
+    ]
+  }
+]
